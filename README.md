@@ -99,6 +99,8 @@ Third-party licenses and notices are listed in [THIRD_PARTY.md](THIRD_PARTY.md).
 
 ## Legal documents
 
+The permanent application footer links to the project-specific notices, MIT license, repository and contact details, and identifies the site operator and published VAT number. The tutorial does not use persistent storage; project autosave and user-requested local copies remain browser-local.
+
 - [Privacy Policy](privacy.html)
 - [Cookie Policy](cookies.html)
 - [Terms of use](terms.html)
