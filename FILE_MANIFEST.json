@@ -13,8 +13,13 @@
     },
     {
       "path": "app.bundle.js",
-      "bytes": 106756,
-      "sha256": "50d0d18650dc3387c71099eec7e4d1cca196b0d1cb80d0adf6c142be40bb4102"
+      "bytes": 106779,
+      "sha256": "a7ae07611d2e53f01e725c6ab1ec2d9e5854d17ca27b35c9e4334b0bed4a2c01"
+    },
+    {
+      "path": "circuit-mark.svg",
+      "bytes": 526,
+      "sha256": "e6d5e9f248089e93d6d9d9ebef1b18f6e9e4ef13ff2d69ef73578331c1b40698"
     },
     {
       "path": "cookies.html",
@@ -24,12 +29,12 @@
     {
       "path": "enhancements.css",
       "bytes": 2791,
-      "sha256": "af003775a9a0f4aed3885e8c74641ee664f068e6d51944b1d79e27c10a53951a"
+      "sha256": "04016bf0d907c1fdebc7d1833d385f21b71b7ddd53073f145e5a8b2cf47af779"
     },
     {
       "path": "enhancements.js",
-      "bytes": 10903,
-      "sha256": "a3ca4ebcef7f09f06009251716fea496534fc0e79d97989ef4ec59607b63772d"
+      "bytes": 11290,
+      "sha256": "2bb5a566b5bc93800eebf83ca49be9613c2ea0f7f3181b32d84d6da4a9526ed4"
     },
     {
       "path": "guide.html",
@@ -38,13 +43,13 @@
     },
     {
       "path": "index.dev.html",
-      "bytes": 25034,
-      "sha256": "b0965178bb3f7f7df5b89b4e7b8f13e217403a690bc9e7badb7ffeefa17d9c84"
+      "bytes": 24494,
+      "sha256": "202b50a1963d5f134100be8ec58b138ea499e48a057ac40646021b993059e6f7"
     },
     {
       "path": "index.html",
-      "bytes": 145308,
-      "sha256": "b0c2678be8852a02b31412e4eb5acf0a669475681d57b968ec8b95a46f7e4a04"
+      "bytes": 144791,
+      "sha256": "3e342ba26a7eaad362fa367bbfc6426895f79d5df90b2fdc8a9094da57b109fb"
     },
     {
       "path": "legal.css",
@@ -68,8 +73,8 @@
     },
     {
       "path": "README.md",
-      "bytes": 5284,
-      "sha256": "8b1223df3f0b0a8610b33331bcfeba4450a48bcf493b0cc19725023f208d2ba6"
+      "bytes": 5631,
+      "sha256": "016779945077f9d9349423dbf1757a1fd776cb681d7613889112111db2594e2e"
     },
     {
       "path": "serve.py",
@@ -78,8 +83,8 @@
     },
     {
       "path": "src/app.js",
-      "bytes": 47960,
-      "sha256": "9fc0b2bdfeafc304ef65d9793115987066b376b7d4419861c33662f493137550"
+      "bytes": 47983,
+      "sha256": "92f661656ae37bce5f37b84dd4cb04c629e0835648cc0e2cadae8df57210ce15"
     },
     {
       "path": "src/arduino.js",
@@ -149,12 +154,17 @@
     {
       "path": "tutorial.css",
       "bytes": 4293,
-      "sha256": "ed2bcdcf2fbd8d5ab032bb6f6d217174969713516845618f062e29b82e4c33b6"
+      "sha256": "9052e3ded7a7fcf36f7c923da1b2487cc83f91e3be49d42b0f89cd389264d026"
     },
     {
       "path": "tutorial.js",
       "bytes": 15629,
-      "sha256": "028346fa2109db90ce4e0730815f464336aa2e7426723556b6f02cc3b2dee74b"
+      "sha256": "3664c7244b03e01403fc7d0cdd474df914c4f66f504171686d2d7738ea7a1176"
+    },
+    {
+      "path": "workbench.css",
+      "bytes": 30460,
+      "sha256": "61e3364370ba29553299fea0004605f1a43ff7d2d34da1f27dd962b766e16219"
     }
   ]
 }
