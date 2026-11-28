@@ -7,6 +7,11 @@
       "sha256": "4a99e74597f8bae83a1a8ed4e99393993549eb38df653361e80ebe01f285b9cc"
     },
     {
+      "path": "_worker.js",
+      "bytes": 991,
+      "sha256": "192795a6c93efd8fa21b0b71c6e5a7dea7ed94d92e09148c590f9019eb2178e1"
+    },
+    {
       "path": "app.bundle.js",
       "bytes": 106756,
       "sha256": "50d0d18650dc3387c71099eec7e4d1cca196b0d1cb80d0adf6c142be40bb4102"
@@ -17,19 +22,29 @@
       "sha256": "4d0ca77319aceb724e3a0cae984ba0a063783a8ae4916639fb26f194a1bfafc4"
     },
     {
+      "path": "enhancements.css",
+      "bytes": 2791,
+      "sha256": "af003775a9a0f4aed3885e8c74641ee664f068e6d51944b1d79e27c10a53951a"
+    },
+    {
+      "path": "enhancements.js",
+      "bytes": 10903,
+      "sha256": "a3ca4ebcef7f09f06009251716fea496534fc0e79d97989ef4ec59607b63772d"
+    },
+    {
       "path": "guide.html",
       "bytes": 8469,
       "sha256": "199ae54a176c052fdf508e588da0b84cd1985d92ee6dc32595bc2931586781da"
     },
     {
       "path": "index.dev.html",
-      "bytes": 24846,
-      "sha256": "9a0e8f05cd3fdedbaf7b88c01a73944d924203cfdcb7e94574f2e88e6690b5e9"
+      "bytes": 25034,
+      "sha256": "b0965178bb3f7f7df5b89b4e7b8f13e217403a690bc9e7badb7ffeefa17d9c84"
     },
     {
       "path": "index.html",
-      "bytes": 145120,
-      "sha256": "60c8ebb649d5006a97846ce8000b837899eabbd3b50aff41f679372d96e2f0b7"
+      "bytes": 145308,
+      "sha256": "b0c2678be8852a02b31412e4eb5acf0a669475681d57b968ec8b95a46f7e4a04"
     },
     {
       "path": "legal.css",
@@ -47,14 +62,14 @@
       "sha256": "0aa619f3f0cbdb46ed30748445d40db66294c611d4e55a4ed3c49aca89ecb95d"
     },
     {
-      "path": "README.md",
-      "bytes": 2713,
-      "sha256": "63e82fd5088468b7d82ddf738b28d738c4b024a7358fa706af6cef36d91ba725"
-    },
-    {
       "path": "privacy.html",
       "bytes": 7399,
       "sha256": "6a5eaed509a2488e91008d79c01cf6dbc95f5f3b1632f99cb3e660b34bef3164"
+    },
+    {
+      "path": "README.md",
+      "bytes": 5284,
+      "sha256": "8b1223df3f0b0a8610b33331bcfeba4450a48bcf493b0cc19725023f208d2ba6"
     },
     {
       "path": "serve.py",
@@ -102,6 +117,11 @@
       "sha256": "0643f4adc5db8a06d104b86fae72291175f3cc17663634e1880986898b88de55"
     },
     {
+      "path": "src/sim-v2.js",
+      "bytes": 2665,
+      "sha256": "7c2e2369b034fe08973e58e5b463b7d86f4b8d616ff024bf205f651c0e025a71"
+    },
+    {
       "path": "src/sim.js",
       "bytes": 10772,
       "sha256": "88d377f57f6ff9c8e21de45134f969c5aea3cd8cac582b383acfa38bba28e171"
@@ -125,6 +145,16 @@
       "path": "THIRD_PARTY.md",
       "bytes": 1371,
       "sha256": "0d76c892cd57d279cf05c0d983b840a3dc9530d4844e1e672c830c93e9226e4a"
+    },
+    {
+      "path": "tutorial.css",
+      "bytes": 4293,
+      "sha256": "ed2bcdcf2fbd8d5ab032bb6f6d217174969713516845618f062e29b82e4c33b6"
+    },
+    {
+      "path": "tutorial.js",
+      "bytes": 15629,
+      "sha256": "028346fa2109db90ce4e0730815f464336aa2e7426723556b6f02cc3b2dee74b"
     }
   ]
 }

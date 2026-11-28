@@ -17,14 +17,7 @@ export default {
       assetRequest = new Request(modular, request);
     }
 
-    const response = await env.ASSETS.fetch(assetRequest);
-    const type = response.headers.get('content-type') || '';
-    if (!type.includes('text/html')) return response;
-    if (!(url.pathname === '/' || url.pathname === '/index.html' || url.pathname === '/index.dev.html')) return response;
-
-    return new HTMLRewriter()
-      .on('head', { element(el) { el.append('<link rel="stylesheet" href="/enhancements.css">', { html: true }); } })
-      .on('body', { element(el) { el.append('<script src="/enhancements.js" defer></script>', { html: true }); } })
-      .transform(response);
+    // Both HTML entry points now load the enhancement and tutorial assets directly.
+    return env.ASSETS.fetch(assetRequest);
   }
 };

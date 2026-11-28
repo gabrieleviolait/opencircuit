@@ -22,7 +22,8 @@ and is not affiliated with the former Diode product.
 - Arduino-style code execution and optional Intel HEX firmware support
 - A lightweight live circuit solver with an optional ngspice/WASM backend
 - Auto-running interactive presets with a live Result panel and enlarged display previews
-- Classic / Diode-style simplified workspace mode
+- Basic / Classic simplified workspace and switchable Advanced mode
+- Guided tutorial with contextual arrows, progress, skip, and restart
 - Rebuilt Classic labs: Arduino Blink, LED & Switch, NPN transistor, PNP transistor, NAND gate, NE555 astable, Slow Fade LED, Sensor → LCD and Pot → Servo
 - Local Fork / duplicate workflow without accounts
 - Embeddable project iframe snippets
@@ -32,6 +33,12 @@ Tactile switches can be held directly in the 3D scene, logic sources toggle on
 click, and preset sensors/potentiometers have accessible controls in the Result
 tab. The in-app [learning guide](guide.html) explains the preset workflow, the
 languages used, and why the fast runtime, AVR8js and SPICE paths coexist.
+
+## Guided tutorial and beginner mode
+
+The guided tutorial opens after the simulator is ready on every full page load. It points to the actual interface, allows interaction, and can be skipped or restarted with the always-visible **TUTORIAL** button. It is available in English and Italian (based on browser language). Tutorial progress is held in memory only: no cookies, browser storage, analytics or network requests are used by the tutorial. Existing project autosave is unchanged.
+
+The workspace starts in Basic mode; use **Advanced** to reveal the full laboratory and **Basic** to return. The tour does not load presets, change your project or start/stop simulation automatically. On smaller screens the main toolbar scrolls and Parts/Lab remain accessible.
 
 ## Classic continuity mode
 
