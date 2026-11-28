@@ -32,6 +32,8 @@ html{background:#090b10}body{min-width:760px}
 window.addEventListener('error',function(e){var b=document.getElementById('bootScreen');if(b&&e.message){b.classList.add('boot-error');b.innerHTML='<div><strong>BOOT ERROR</strong><span>'+String(e.message).replace(/[<>&]/g,function(c){return {'<':'&lt;','>':'&gt;','&':'&amp;'}[c]})+'</span><small>CHECK CDN.JSDELIVR.NET / RELOAD</small></div>'}});
 window.addEventListener('unhandledrejection',function(e){console.error(e.reason)});
 </script>
+<link rel="stylesheet" href="./enhancements.css">
+<link rel="stylesheet" href="./tutorial.css">
 </head>
 <body>
 <div id="bootScreen" class="boot-screen" role="status" aria-live="polite"><div><div class="boot-kicker"><b>OC3D</b><span>BOOT / v3.2</span></div><strong>OpenCircuit 3D</strong><span id="bootStatus" class="boot-status">INITIALIZING WORKSPACE</span><div class="boot-loader"></div><small id="bootDetail">WEBGL / AVR8 / SPICE</small></div></div>
@@ -107,4 +109,6 @@ window.addEventListener('unhandledrejection',function(e){console.error(e.reason)
 <dialog id="displayDialog" class="display-dialog"><form method="dialog"><div class="display-dialog-head"><div><small>VIRTUAL DISPLAY</small><h3 id="displayDialogTitle">Display</h3></div><button value="cancel" aria-label="Close display">×</button></div><div id="displayDialogScreen" class="virtual-display enlarged"><span>DISPLAY</span></div><p>The same text is rendered on the component in the 3D scene. Edit it from Inspector or let the running firmware update it.</p></form></dialog>
 <noscript><div style="position:fixed;inset:0;z-index:10000;background:#090b10;color:white;display:grid;place-items:center;font-family:system-ui"><div>JavaScript is required to run OpenCircuit 3D.</div></div></noscript>
 <script type="module" src="./src/app.js"></script>
+<script src="./enhancements.js" defer></script>
+<script src="./tutorial.js" defer></script>
 </body></html>

@@ -69,6 +69,8 @@ body{min-width:0}#app{width:100vw;max-width:100%;min-width:0;overflow:hidden}.to
 window.addEventListener('error',function(e){var b=document.getElementById('bootScreen');if(b&&e.message){b.classList.add('boot-error');b.innerHTML='<div><strong>BOOT ERROR</strong><span>'+String(e.message).replace(/[<>&]/g,function(c){return {'<':'&lt;','>':'&gt;','&':'&amp;'}[c]})+'</span><small>CHECK CDN.JSDELIVR.NET / RELOAD</small></div>'}});
 window.addEventListener('unhandledrejection',function(e){console.error(e.reason)});
 </script>
+<link rel="stylesheet" href="./enhancements.css">
+<link rel="stylesheet" href="./tutorial.css">
 </head>
 <body>
 <div id="bootScreen" class="boot-screen" role="status" aria-live="polite"><div><div class="boot-kicker"><b>OC3D</b><span>BOOT / v3.2</span></div><strong>OpenCircuit 3D</strong><span id="bootStatus" class="boot-status">INITIALIZING WORKSPACE</span><div class="boot-loader"></div><small id="bootDetail">WEBGL / AVR8 / SPICE</small></div></div>
@@ -593,4 +595,6 @@ menu.querySelectorAll("[data-preset]").forEach(button=>button.onclick=()=>{menu.
 window.addEventListener("keydown",e=>{const tag=document.activeElement?.tagName,typing=["TEXTAREA","INPUT","SELECT"].includes(tag)||document.activeElement?.isContentEditable,controlFocus=["BUTTON","A"].includes(tag);if((e.ctrlKey||e.metaKey)&&e.key==="Enter"){e.preventDefault();run()}if((e.ctrlKey||e.metaKey)&&e.key.toLowerCase()==="z"&&!e.shiftKey){e.preventDefault();undo()}if(((e.ctrlKey||e.metaKey)&&e.key.toLowerCase()==="y")||((e.ctrlKey||e.metaKey)&&e.shiftKey&&e.key.toLowerCase()==="z")){e.preventDefault();redo()}if(typing)return;if(e.code==="Space"){e.preventDefault();if(!e.repeat)toggleViewLock();return}if(controlFocus)return;if(e.key.toLowerCase()==="w"){e.preventDefault();scene.setMode(scene.mode==="wire"?"select":"wire")}if(e.key.toLowerCase()==="r"){e.preventDefault();scene.rotateSelected()}if(e.key.toLowerCase()==="s"){e.preventDefault();$("#snapBtn").click()}if(e.key==="Delete"||e.key==="Backspace")scene.removeSelected();if(e.key==="Escape")scene.setMode("select")});
 boot().then(()=>{updateStats();document.documentElement.classList.add("app-ready");const b=$("#bootScreen");if(b)b.remove()}).catch(err=>{console.error(err);const b=$("#bootScreen");if(b){b.classList.add("boot-error");b.innerHTML=`<div><strong>BOOT ERROR</strong><span>${String(err?.message||err)}</span><small>CHECK CDN.JSDELIVR.NET / RELOAD</small></div>`}});
 </script>
+<script src="./enhancements.js" defer></script>
+<script src="./tutorial.js" defer></script>
 </body></html>

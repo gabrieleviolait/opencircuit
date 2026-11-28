@@ -39,12 +39,12 @@ ready(()=>{
   const group=document.createElement('div'); group.className='oc-enhance-group';
   const mode=document.createElement('button'); mode.className='small oc-mode-btn'; mode.type='button';
   const mobile=document.createElement('div'); mobile.className='oc-mobile-tools';
-  const parts=document.createElement('button'); parts.className='small'; parts.textContent='Parts';
-  const lab=document.createElement('button'); lab.className='small'; lab.textContent='Lab';
-  mobile.append(parts,lab); group.append(mode,mobile); toolbar.appendChild(group);
-  const badge=document.createElement('div'); badge.className='oc-classic-badge hidden'; badge.textContent='CLASSIC MODE'; viewportWrap.appendChild(badge);
-  const setMode=(classic)=>{document.body.classList.toggle('oc-classic',classic);mode.classList.toggle('active',classic);mode.textContent=classic?'Classic ✓':'Classic';badge.classList.toggle('hidden',!classic);localStorage.setItem('opencircuit-ui-mode',classic?'classic':'advanced');};
-  setMode(localStorage.getItem('opencircuit-ui-mode')==='classic'); mode.onclick=()=>setMode(!document.body.classList.contains('oc-classic'));
+  const parts=document.createElement('button'); parts.className='small'; parts.textContent='Parts'; parts.id='ocPartsToggle';
+  const lab=document.createElement('button'); lab.className='small'; lab.textContent='Lab'; lab.id='ocLabToggle';
+  mobile.append(parts,lab); group.append(mode,mobile); toolbar.after(group);
+  const badge=document.createElement('div'); badge.className='oc-classic-badge hidden'; badge.textContent='BASIC MODE'; viewportWrap.appendChild(badge);
+  const setMode=(classic)=>{document.body.classList.toggle('oc-classic',classic);mode.classList.toggle('active',classic);mode.textContent=classic?'Advanced':'Basic';mode.title=classic?'Switch to advanced tools':'Switch to basic workspace';mode.setAttribute('aria-label',mode.title);mode.setAttribute('aria-pressed',String(!classic));badge.classList.toggle('hidden',!classic);if(classic&&$('[data-tab="instruments"]')?.classList.contains('active'))$('[data-tab="result"]')?.click();};
+  setMode(true); mode.onclick=()=>setMode(!document.body.classList.contains('oc-classic'));
   const closeDrawers=()=>document.body.classList.remove('oc-left-open','oc-right-open');
   parts.onclick=()=>{const v=!document.body.classList.contains('oc-left-open');closeDrawers();document.body.classList.toggle('oc-left-open',v)};
   lab.onclick=()=>{const v=!document.body.classList.contains('oc-right-open');closeDrawers();document.body.classList.toggle('oc-right-open',v)};
