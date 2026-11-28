@@ -46,10 +46,13 @@ ready(()=>{
   const setMode=(classic)=>{document.body.classList.toggle('oc-classic',classic);mode.classList.toggle('active',classic);mode.textContent=classic?'Advanced':'Basic';mode.title=classic?'Switch to advanced tools':'Switch to basic workspace';mode.setAttribute('aria-label',mode.title);mode.setAttribute('aria-pressed',String(!classic));badge.classList.toggle('hidden',!classic);if(classic&&$('[data-tab="instruments"]')?.classList.contains('active'))$('[data-tab="result"]')?.click();};
   setMode(true); mode.onclick=()=>setMode(!document.body.classList.contains('oc-classic'));
   const closeDrawers=()=>document.body.classList.remove('oc-left-open','oc-right-open');
-  parts.onclick=()=>{const v=!document.body.classList.contains('oc-left-open');closeDrawers();document.body.classList.toggle('oc-left-open',v)};
-  lab.onclick=()=>{const v=!document.body.classList.contains('oc-right-open');closeDrawers();document.body.classList.toggle('oc-right-open',v)};
-  viewportWrap.addEventListener('pointerdown',()=>{if(innerWidth<=760)closeDrawers()});
+  parts.onclick=()=>{const v=!document.body.classList.contains('oc-left-open');closeDrawers();document.body.classList.remove('left-collapsed');document.body.classList.toggle('oc-left-open',v)};
+  lab.onclick=()=>{const v=!document.body.classList.contains('oc-right-open');closeDrawers();document.body.classList.remove('right-collapsed');document.body.classList.toggle('oc-right-open',v)};
+  viewportWrap.addEventListener('pointerdown',event=>{if(innerWidth<=820&&!event.target.closest('.panel-reopen'))closeDrawers()});
 
+  for(const [id,side] of [['collapseLeft','left'],['collapseRight','right']]){
+    $('#'+id)?.addEventListener('click',event=>{if(innerWidth<=820){event.stopImmediatePropagation();document.body.classList.remove('oc-'+side+'-open');}},true);
+  }
   const modal=document.createElement('div'); modal.className='oc-modal'; modal.innerHTML='<div class="oc-card"><h2 id="ocModalTitle"></h2><p id="ocModalText"></p><textarea id="ocModalCode" spellcheck="false"></textarea><div class="oc-actions"><button id="ocClose">Close</button><button id="ocCopy" class="primary">Copy</button></div></div>'; document.body.appendChild(modal);
   const showModal=(title,text,code)=>{$('#ocModalTitle').textContent=title;$('#ocModalText').textContent=text;$('#ocModalCode').value=code;modal.classList.add('open');};
   $('#ocClose').onclick=()=>modal.classList.remove('open'); modal.addEventListener('pointerdown',e=>{if(e.target===modal)modal.classList.remove('open')});

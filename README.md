@@ -34,6 +34,10 @@ click, and preset sensors/potentiometers have accessible controls in the Result
 tab. The in-app [learning guide](guide.html) explains the preset workflow, the
 languages used, and why the fast runtime, AVR8js and SPICE paths coexist.
 
+## Engineering workbench appearance
+
+The interface uses a compact graphite workbench, amber selection accents, green instrument readouts, schematic-style component symbols and native system fonts. The visual layer is local CSS and SVG; no new dependencies or external assets are required. The simulation engine and project formats are unchanged.
+
 ## Guided tutorial and beginner mode
 
 The guided tutorial opens after the simulator is ready on every full page load. It points to the actual interface, allows interaction, and can be skipped or restarted with the always-visible **TUTORIAL** button. It is available in English and Italian (based on browser language). Tutorial progress is held in memory only: no cookies, browser storage, analytics or network requests are used by the tutorial. Existing project autosave is unchanged.
