@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://opencircuit.pages.dev/sitemap.xml
